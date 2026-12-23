@@ -1,6 +1,6 @@
 # Document Feature Comparison Report
 
-Generated from 23 selected Word documents in the SharePoint **Analysis / Compare** folder.
+Generated from 28 selected Word documents in the SharePoint **Analysis / Compare** folder.
 
 > Note: Word page count isn't exposed by the extracted text stream, so **Total pages** is estimated at ~500 words per page. Section counts are derived from Markdown-style headings extracted from the Word files.
 
@@ -12,15 +12,17 @@ Generated from 23 selected Word documents in the SharePoint **Analysis / Compare
 
 > Update (18 December 2026): `20261218-Cowork-GPT-63-Astra.docx` has been added. Totals, averages, rankings and observations below include the 24-document comparison set.
 
+> Update (23 December 2026): `20261223-Cowork-Opus-56.docx` and `20261223-Cowork-Sonnet-56.docx` have been added. The previously inventory-only `20261013-Argon.docx` and `20261113-Cowork-Fable52.docx` entries are also included in the comprehensive 28-document set.
+
 ## Executive summary
 
 | Metric | Value |
 |---|---:|
-| Documents compared | 24 |
-| Total extracted words | 355554 |
-| Average words per document | 14815 |
-| Total file size | 16040690 bytes (15.30 MB) |
-| Average file size | 668362 bytes (652.7 KB) |
+| Documents compared | 28 |
+| Total extracted words | 402442 |
+| Average words per document | 14373 |
+| Total file size | 17374724 bytes (16.57 MB) |
+| Average file size | 620526 bytes (605.98 KB) |
 | Longest document by words | 20261009-Chat-GPT61Sol.docx and 2026109-Chat-Opus55.docx (61324 words each) |
 | Smallest document by words | 20270730-Chat-GPT55-Quick.docx (1948 words) |
 | Largest file by size | 2026109-Chat-Opus55.docx (3197961 bytes) |
@@ -51,9 +53,13 @@ Generated from 23 selected Word documents in the SharePoint **Analysis / Compare
 | 19 | 20260930-Cowork-GPT61Sol.docx | Cowork | GPT 6.1 Sol | 1562116 | 1525.5 | 196361 | 30101 | 60 | 66 | 14 | 49 | 3 | 421 | 0 | 446 | 0 | 62 | 30/09/2026 7:29 PM | 30/09/2026 7:18 PM |
 | 20 | 20261009-Chat-GPT61Sol.docx | Chat | GPT 6.1 Sol | 3186776 | 3112.1 | 415537 | 61324 | 123 | 175 | 18 | 57 | 100 | 1440 | 0 | 668 | 0 | 424 | 9/10/2026 5:42 PM | 9/10/2026 6:59 PM |
 | 21 | 2026109-Chat-Opus55.docx | Chat | Opus 5.5 | 3197961 | 3123.0 | 415537 | 61324 | 123 | 175 | 18 | 57 | 100 | 1440 | 0 | 668 | 0 | 424 | 9/10/2026 5:42 PM | 9/10/2026 6:59 PM |
-| 22 | 20261118-Cowork-GPT-6.2-Astra.docx | Cowork | GPT 6.2 Astra | 288250 | 281.5 | 71704 | 10802 | 22 | 31 | 14 | 15 | 2 | 163 | 0 | 89 | 3 | 56 | 18/11/2026 9:30 PM | 18/11/2026 9:42 PM |
-| 23 | 20261118-Cowork-GPT-62-Sol.docx | Cowork | GPT 6.2 Sol | 178908 | 174.7 | 72408 | 10705 | 22 | 40 | 14 | 24 | 2 | 185 | 0 | 84 | 2 | 65 | 18/11/2026 10:10 PM | 18/11/2026 10:16 PM |
-| 24 | 20261218-Cowork-GPT-63-Astra.docx | Cowork | GPT 6.3 Astra | 205142 | 200.3 | 43519 | 5893 | 12 | 45 | 14 | 28 | 3 | 162 | 0 | 117 | 2 | 37 | 18/12/2026 3:38 PM | 18/12/2026 3:38 PM |
+| 22 | 20261013-Argon.docx | Chat | Argon | 71638 | 70.0 | 66109 | 9166 | 18 | 42 | 1 | 14 | 27 | 522 | 60 | 46 | 0 | 33 | 23/12/2013 11:15 PM | 23/12/2013 11:15 PM |
+| 23 | 20261113-Cowork-Fable52.docx | Cowork | Fable 5.2 | 471828 | 460.8 | 105393 | 14445 | 29 | 71 | 14 | 57 | 0 | 436 | 69 | 190 | 6 | 139 | 11/11/2026 9:35 AM | 11/11/2026 9:46 AM |
+| 24 | 20261118-Cowork-GPT-6.2-Astra.docx | Cowork | GPT 6.2 Astra | 288250 | 281.5 | 71704 | 10802 | 22 | 31 | 14 | 15 | 2 | 163 | 0 | 89 | 3 | 56 | 18/11/2026 9:30 PM | 18/11/2026 9:42 PM |
+| 25 | 20261118-Cowork-GPT-62-Sol.docx | Cowork | GPT 6.2 Sol | 178908 | 174.7 | 72408 | 10705 | 22 | 40 | 14 | 24 | 2 | 185 | 0 | 84 | 2 | 65 | 18/11/2026 10:10 PM | 18/11/2026 10:16 PM |
+| 26 | 20261218-Cowork-GPT-63-Astra.docx | Cowork | GPT 6.3 Astra | 205142 | 200.3 | 43519 | 5893 | 12 | 45 | 14 | 28 | 3 | 162 | 0 | 117 | 2 | 37 | 18/12/2026 3:38 PM | 18/12/2026 3:38 PM |
+| 27 | 20261223-Cowork-Opus-56.docx | Cowork | Opus 5.6 | 492152 | 480.6 | 82199 | 12779 | 26 | 51 | 14 | 37 | 0 | 1079 | 0 | 187 | 6 | 0 | 23/12/2026 2:02 PM | 23/12/2026 2:07 PM |
+| 28 | 20261223-Cowork-Sonnet-56.docx | Cowork | Sonnet 5.6 | 298416 | 291.4 | 72216 | 10498 | 21 | 54 | 0 | 14 | 40 | 1230 | 0 | 249 | 4 | 0 | 23/12/2026 1:47 PM | 23/12/2026 1:48 PM |
 
 ## Ranked comparisons
 
@@ -67,24 +73,28 @@ Generated from 23 selected Word documents in the SharePoint **Analysis / Compare
 | 4 | 20260902-Cowork-Fable-51.docx | 21129 | 43 | 154381 |
 | 5 | 20260812-Chat-Opus.docx | 18350 | 37 | 132287 |
 | 6 | 20260809-Cowork-Opus5.docx | 15802 | 32 | 110201 |
-| 7 | 20260810-Cowork-Fable5(Preview).docx | 12406 | 25 | 86057 |
-| 8 | 20260729-Cowork-FB5(Copilot)(Preview.docx | 11990 | 24 | 81508 |
-| 9 | 20260808-Cowork-Sonnet5.docx | 11543 | 24 | 79955 |
-| 10 | 20260923-Cowork-Opus55.docx | 11308 | 23 | 71159 |
-| 11 | 20260917-Cowork-GPT6Astra.docx | 11267 | 23 | 81758 |
-| 12 | 20261118-Cowork-GPT-6.2-Astra.docx | 10802 | 22 | 71704 |
-| 13 | 20261118-Cowork-GPT-62-Sol.docx | 10705 | 22 | 72408 |
-| 14 | 20260810-Cowork-Opus48.docx | 9662 | 20 | 68221 |
-| 15 | 20260930-Chat-Advanced-reasoning.docx | 8992 | 18 | 66166 |
-| 16 | 20260804-Cowork-GPT56Sol.docx | 8344 | 17 | 62212 |
-| 17 | 20260917-Cowork-GPT6Sol.docx | 7793 | 16 | 55010 |
-| 18 | 20260812-Chat-GPT-5.6-Quick.docx | 6130 | 13 | 55843 |
-| 18 | 20260812-Chat-Sonnet.docx | 6130 | 13 | 55843 |
-| 20 | 20261218-Cowork-GPT-63-Astra.docx | 5893 | 12 | 43519 |
-| 21 | 20260811-Cowork-GPT56Terra.docx | 4832 | 10 | 39119 |
-| 22 | 20260811-Cowork-GPT55.docx | 4567 | 10 | 35716 |
-| 23 | 20260730-Chat-GPT56-Think.docx | 3212 | 7 | 27218 |
-| 24 | 20270730-Chat-GPT55-Quick.docx | 1948 | 4 | 15869 |
+| 7 | 20261113-Cowork-Fable52.docx | 14445 | 29 | 105393 |
+| 8 | 20261223-Cowork-Opus-56.docx | 12779 | 26 | 82199 |
+| 9 | 20260810-Cowork-Fable5(Preview).docx | 12406 | 25 | 86057 |
+| 10 | 20260729-Cowork-FB5(Copilot)(Preview.docx | 11990 | 24 | 81508 |
+| 11 | 20260808-Cowork-Sonnet5.docx | 11543 | 24 | 79955 |
+| 12 | 20260923-Cowork-Opus55.docx | 11308 | 23 | 71159 |
+| 13 | 20260917-Cowork-GPT6Astra.docx | 11267 | 23 | 81758 |
+| 14 | 20261118-Cowork-GPT-6.2-Astra.docx | 10802 | 22 | 71704 |
+| 15 | 20261118-Cowork-GPT-62-Sol.docx | 10705 | 22 | 72408 |
+| 16 | 20261223-Cowork-Sonnet-56.docx | 10498 | 21 | 72216 |
+| 17 | 20260810-Cowork-Opus48.docx | 9662 | 20 | 68221 |
+| 18 | 20261013-Argon.docx | 9166 | 18 | 66109 |
+| 19 | 20260930-Chat-Advanced-reasoning.docx | 8992 | 18 | 66166 |
+| 20 | 20260804-Cowork-GPT56Sol.docx | 8344 | 17 | 62212 |
+| 21 | 20260917-Cowork-GPT6Sol.docx | 7793 | 16 | 55010 |
+| 22 | 20260812-Chat-GPT-5.6-Quick.docx | 6130 | 13 | 55843 |
+| 22 | 20260812-Chat-Sonnet.docx | 6130 | 13 | 55843 |
+| 24 | 20261218-Cowork-GPT-63-Astra.docx | 5893 | 12 | 43519 |
+| 25 | 20260811-Cowork-GPT56Terra.docx | 4832 | 10 | 39119 |
+| 26 | 20260811-Cowork-GPT55.docx | 4567 | 10 | 35716 |
+| 27 | 20260730-Chat-GPT56-Think.docx | 3212 | 7 | 27218 |
+| 28 | 20270730-Chat-GPT55-Quick.docx | 1948 | 4 | 15869 |
 
 ### By file size
 
@@ -143,6 +153,10 @@ Generated from 23 selected Word documents in the SharePoint **Analysis / Compare
 | 20261118-Cowork-GPT-6.2-Astra.docx | 348 | 7.4 | 0.0 |
 | 20261118-Cowork-GPT-62-Sol.docx | 268 | 8.4 | 0.0 |
 | 20261218-Cowork-GPT-63-Astra.docx | 131 | 13.5 | 0.0 |
+| 20261013-Argon.docx | 218 | 29.0 | 6.5 |
+| 20261113-Cowork-Fable52.docx | 204 | 15.1 | 4.8 |
+| 20261223-Cowork-Opus-56.docx | 251 | 41.5 | 0.0 |
+| 20261223-Cowork-Sonnet-56.docx | 194 | 58.6 | 0.0 |
 
 ## Key differences observed
 
@@ -153,6 +167,7 @@ Generated from 23 selected Word documents in the SharePoint **Analysis / Compare
 - **October comparison entries:** The two 9 October Chat documents each add 61324 words across 175 headings, 668 table rows and 424 URL references, with no embedded image markers. Their text and structural counts match; file sizes differ.
 - **New November comparison entries:** The Astra 6.2 and Sol 6.2 Cowork reports are closely matched at 10802 and 10705 words respectively. The Astra report contains 31 headings, 163 paragraphs, 14 tables spanning 89 rows and 56 URL references; the Sol report contains 40 headings, 185 paragraphs, 10 tables spanning 84 rows and 65 URL references.
 - **New December comparison entry:** `20261218-Cowork-GPT-63-Astra.docx` adds 5893 words across 45 Word headings, 162 paragraphs, 17 tables spanning 117 rows, 37 URL references and 2 embedded images. It is 205142 bytes (200.3 KB), with 28.7 words per KB.
+- **New 23 December entries:** `20261223-Cowork-Opus-56.docx` adds 12779 words, 51 headings, 27 tables spanning 187 rows and 6 images. `20261223-Cowork-Sonnet-56.docx` adds 10498 words, 54 headings, 34 tables spanning 249 rows and 4 images.
 - **Documents with real table structure:** The two 9 October Chat documents each contain 66 tables spanning 668 rows. 20260923-Cowork-Opus55.docx contains 30 tables spanning 512 rows, while 20260930-Cowork-GPT61Sol.docx contains 52 tables spanning 446 rows, 20260902-Cowork-Fable-51.docx contains 24 tables spanning 328 rows, 20260917-Cowork-GPT6Astra.docx contains 24 tables spanning 175 rows and 20260930-Chat-Advanced-reasoning.docx contains 81 table rows.
 - **Most heavily sectioned documents:** The two 9 October Chat reports tie at 175 headings (18 H1, 57 H2 and 100 H3), followed by 20260930-Chat-Advanced-reasoning.docx at 82 headings.
 - **Most table-heavy documents:** The two 9 October Chat reports each contain 668 table rows in 66 tables, followed by 20260923-Cowork-Opus55.docx with 30 tables spanning 512 rows.
@@ -356,6 +371,32 @@ Despite having slightly fewer words than the Astra 6.2 report, it has more chara
 | File size | 205142 bytes (200.3 KB) |
 
 It presents the traditional MSP/TSP model as subject to selective obsolescence rather than sector-wide collapse. The report is strongly decision-oriented, with an executive summary, methodology limits, 2030 financial models, productivity-uptake analysis, acquisition implications and explicit board decision gates. It combines Australian operating context with international evidence and clearly separates observed results, management assumptions and illustrative scenarios.
+
+### 20261223-Cowork-Opus-56.docx at a glance
+
+| Attribute | Value |
+|---|---|
+| Mode / model | Cowork, Opus 5.6 |
+| Words / characters | 12779 / 82199 |
+| Estimated pages | 26 |
+| Headings (H1 / H2 / H3) | 51 (14 / 37 / 0) |
+| Body paragraphs | 1079 |
+| Tables / table rows | 27 / 187 |
+| Images | 6 |
+| File size | 492152 bytes (480.6 KB) |
+
+### 20261223-Cowork-Sonnet-56.docx at a glance
+
+| Attribute | Value |
+|---|---|
+| Mode / model | Cowork, Sonnet 5.6 |
+| Words / characters | 10498 / 72216 |
+| Estimated pages | 21 |
+| Headings (H1 / H2 / H3) | 54 (0 / 14 / 40) |
+| Body paragraphs | 1230 |
+| Tables / table rows | 34 / 249 |
+| Images | 4 |
+| File size | 298416 bytes (291.4 KB) |
 
 ## Methodology
 
